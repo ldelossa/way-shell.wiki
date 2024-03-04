@@ -12,11 +12,17 @@ And from `way-sh`
 $ way-sh theme
 Summary:
 	Adjust aspects of Way-Shell's theme.
+
+	The dump commands will write the respective theme to
+	$HOME/.config/way-shell/way-shell-{light|dark}.css for editing.
+
+	Toggling the theme (light-to-dark or vice versa) will show the 
+	results of any edits.
 Commands:
 	dark 		- set dark theme
 	light 		- set light theme
-	dump-dark 	- set dark theme
-	dump-light 	- set light theme
+	dump-dark 	- dump dark theme
+	dump-light 	- dump light theme
 ```
 
 When a style is changed if the script `$HOME/.config/way-shell/on_theme_change.sh` exists it will be invoked with a single argument: "light" or "dark" depending on whether the style was changed to the respective value. 
