@@ -1,12 +1,12 @@
 # Backlight and Keyboard Brightness Integration
 
-Linux makes adjust brightness parameters on a laptop's screen and keyboard available via a virtual directly. 
+Linux makes adjusting brightness parameters on a laptop's screen and keyboard available via a virtual directly. 
 
-These directories can always be located at the directory `/sys/class/[backlight|leds]` 
+These directories can always be located within `/sys/class/[backlight|leds]` 
 
 However, you typically need to be `root` to adjust these. 
 
-Way-Shell interfaces with SystemD's LoginD feature which can act as a `root` proxy for adjusting the brightness files found in these virtual directories. 
+Way-Shell interfaces with Systemd's Logind service which can act as a `root` proxy for adjusting the brightness files found in these virtual directories. 
 
 ## Laptop Screen Brightness
 
